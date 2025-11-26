@@ -8,11 +8,11 @@ const Navbar = () => {
   const [toggle, setToggle] = useState(false);
 
   const navLinks = [
-    { id: "/", title: "Home" },
-    { id: "subjects", title: "Subjects" },
-    { id: "students", title: "Students" },
-    { id: "instructors", title: "Instructors" },
-    {id:"about",title:"About"},
+    { path: "/", title: "Home" },
+    { path: "/subjects", title: "Subjects" },
+    { path: "/students", title: "Students" },
+    { path: "/instructors", title: "Instructors" },
+    { path: "/about", title: "About" },
   ];
 
   return (
@@ -41,15 +41,13 @@ const Navbar = () => {
         <ul className="list-none hidden sm:flex flex-row gap-10">
           {navLinks.map((link) => (
             <li
-              key={link.id}
+              key={link.path}
               className={`${
                 active === link.title ? "text-white" : "text-gray-300"
               } hover:text-white text-[18px] font-medium cursor-pointer`}
               onClick={() => setActive(link.title)}
             >
-              <Link to={`/${link.id === "/" ? "" : link.id}`}>
-                {link.title}
-              </Link>
+              <Link to={link.path}>{link.title}</Link>
             </li>
           ))}
 
@@ -81,7 +79,7 @@ const Navbar = () => {
             <ul className="list-none flex flex-col gap-4">
               {navLinks.map((link) => (
                 <li
-                  key={link.id}
+                  key={link.path}
                   className={`${
                     active === link.title ? "text-white" : "text-gray-300"
                   } text-[16px] font-medium cursor-pointer`}
@@ -90,9 +88,7 @@ const Navbar = () => {
                     setToggle(false);
                   }}
                 >
-                  <Link to={`/${link.id === "/" ? "" : link.id}`}>
-                    {link.title}
-                  </Link>
+                  <Link to={link.path}>{link.title}</Link>
                 </li>
               ))}
 

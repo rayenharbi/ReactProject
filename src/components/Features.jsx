@@ -6,6 +6,9 @@ const Features = () => {
     { id: 1, title: "Card 1", text: "This is the first card",img_avatar},
     { id: 2, title: "Card 2", text: "This is the second card",img_avatar },
     { id: 3, title: "Card 3", text: "This is the third card",img_avatar },
+     { id: 4, title: "Card 3", text: "This is the fourth card",img_avatar },
+      { id: 5, title: "Card 3", text: "This is the fiveth card",img_avatar },
+       { id: 6, title: "Card 3", text: "This is the sixth card",img_avatar },
   ];
 
   return (

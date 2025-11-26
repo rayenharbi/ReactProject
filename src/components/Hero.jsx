@@ -1,14 +1,15 @@
-import {bg} from "../assets";
 import { Link } from "react-router-dom";
-import Button from 'react-bootstrap/Button';
+
+const heroBackground =
+  'linear-gradient(rgba(5, 8, 22, 0.55), rgba(5, 8, 22, 0.55)), url("https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80")';
 
 const Hero = () => {
   return (
     <section
       className="w-full h-[80vh] flex flex-col justify-center items-center text-center px-6 mt-20 bg-cover bg-center bg-no-repeat"
-      style={{ backgroundImage: `url(${bg})` }}
+      style={{ backgroundImage: heroBackground }}
     >
-      <div className="bg-black/50 w-full h-full flex flex-col justify-center items-center">
+      <div className="w-full h-full flex flex-col justify-center items-center">
         <h1 className="text-4xl sm:text-6xl font-bold text-white mb-4">
           PFE Management Platform
         </h1>
@@ -20,6 +21,7 @@ const Hero = () => {
 
        <div className="mt-8 flex gap-4">
   {/* EXPLORE BUTTON */}
+  
   <Link
     to="/subjects"
     className="
